@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Dicee</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css?family=Indie+Flower|Lobster" rel="stylesheet">
+
+  </head>
+  <body>
+
+    <div class="container">
+      <h1>Dice Game</h1>
+
+      <div class="dice">
+        <p>Player 1</p>
+        <video class="img1" src="img/dice6.mp4" autoplay muted loop></video>
+        <p id="score1">Score: 0</p>
+        <p id="current1">Current: 0</p>
+      </div>
+
+      <div class="dice">
+        <p>Player 2</p>
+        <video class="img2" src="img/dice6.mp4" autoplay muted loop></video>
+        <p id="score2">Score: 0</p>
+        <p id="current2">Current: 0</p>
+      </div>
+
+    </div>
+
+    <div class="container">
+        <button id="roll">Roll Dice</button>
+        <button id="hold">Hold</button>
+        <button id="restart">Restart Game</button> 
+    </div>
+
+
+        <h2 id="winner"></h2>
+
+    <footer >
+      JDevGames
+    </footer>
+
+    <script src="script.js" charset="utf-8"></script>
+
+  </body>
+</html>
